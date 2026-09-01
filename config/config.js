@@ -1,7 +1,9 @@
+require("dotenv").config();
+
 const config = {
-    MONGO_URI: "mongodb+srv://admin:admin@gustoservices.jvzcrdm.mongodb.net/?retryWrites=true&w=majority",
-    JWT_SECRET: "jwt_secret_key",
+    MONGO_URI: process.env.MONGO_URI,
+    JWT_SECRET: process.env.JWT_SECRET,
   };
-  
+
   module.exports = config;
   
